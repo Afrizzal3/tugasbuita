@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Ban Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="hero-banner">
+        <nav class="top-nav">
+            <div class="logo-text">ban ban ban</div>
+            <div class="nav-icons">
+                <button class="cart-button" onclick="openCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+        
+        <div class="hero-content">
+            <h1>Ban Handal,</h1>
+            <h1>Perjalanan Tanpa</h1>
+            <h1>Batas</h1>
+        </div>
+    </header>
+
+    <main>
+        <h2>Produk Ban Unggulan</h2>
+        <div class="product-grid" id="product-list">
+            </div>
+    </main>
+    
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeCart()">&times;</span>
+            <h3>Keranjang Belanja Anda</h3>
+            <ul id="cart-items">
+                </ul>
+            <p>Total: <span id="cart-total">Rp 0</span></p>
+            <a href="https://www.instagram.com/akun_toko_anda/" target="_blank" class="checkout-button">
+                Proses Pesanan via Instagram <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Toko Ban Jaya. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
